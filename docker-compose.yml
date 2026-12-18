@@ -1,0 +1,11 @@
+services:
+  snake:
+    build: .
+    ports:
+      - "80:80"
+    volumes:
+      - snake-storage:/storage
+    restart: unless-stopped
+
+volumes:
+  snake-storage:
