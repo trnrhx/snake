@@ -11,6 +11,14 @@ A classic Snake game in a single HTML file (`index.html`), packaged as a Docker 
 
 ## Quick Start
 
+Pull the prebuilt image from GitHub Container Registry:
+
+```bash
+docker run -d --name snake -p 80:80 -v snake-storage:/storage ghcr.io/trnrhx/snake:latest
+```
+
+Or build locally:
+
 ```bash
 docker build -t snake .
 docker run -d --name snake -p 80:80 -v snake-storage:/storage snake
